@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "scripts": [
+    { "id": "build", "name": "Build", "command": "just build", "icon": "build", "runOnWorktreeCreate": false },
+    { "id": "run", "name": "Run", "command": "just run", "icon": "play", "runOnWorktreeCreate": false, "async": true },
+    { "id": "test", "name": "Test", "command": "just test", "icon": "test", "runOnWorktreeCreate": false }
+  ]
+}
